@@ -1,4 +1,4 @@
-package ru.naumov.nxumxvmanager.ui.theme
+package ru.naumov.core.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
 
