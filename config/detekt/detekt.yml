@@ -7,12 +7,23 @@ config:
 processors:
   active: true
 
+console-reports:
+  active: true
+
+output-reports:
+  active: true
+  exclude:
+    - 'XmlOutputReport'
+    - 'sarif'
+    - 'MdOutputReport'
+
+naming:
+  FunctionNaming:
+    active: true
+    ignoreAnnotated: ['Composable', 'Preview']
+
 style:
   MagicNumber:
     active: false
   WildcardImport:
     active: false
-
-excludes:
-  - '**/build/**'
-  - '**/generated/**'
