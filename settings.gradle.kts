@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -19,6 +20,15 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Nxumxv Manager"
+rootProject.name = "NxumxvManager"
+
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
- 
+include(":core:designsystem")
+include(":core:data")
+include(":core:database")
+include(":core:datastore-proto")
+include(":core:datastore")
+include(":core:model")
+include(":core:domain")
+include(":core:ui")
